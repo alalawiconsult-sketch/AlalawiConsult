@@ -1,4 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://alalawiconsult.sa/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+<url><loc>https://alalawiconsult.sa/</loc><changefreq>weekly</changefreq></url>
+<url><loc>https://alalawiconsult.sa/building-licenses/</loc><changefreq>weekly</changefreq></url>
+<url><loc>https://alalawiconsult.sa/existing-conditions/</loc><changefreq>weekly</changefreq></url>
+<url><loc>https://alalawiconsult.sa/design/</loc><changefreq>weekly</changefreq></url>
+<url><loc>https://alalawiconsult.sa/supervision/</loc><changefreq>weekly</changefreq></url>
+<url><loc>https://alalawiconsult.sa/services/</loc><changefreq>weekly</changefreq></url>
+<url><loc>https://alalawiconsult.sa/projects/</loc><changefreq>weekly</changefreq></url>
+<url><loc>https://alalawiconsult.sa/about/</loc><changefreq>weekly</changefreq></url>
+<url><loc>https://alalawiconsult.sa/articles/</loc><changefreq>weekly</changefreq></url>
+<url><loc>https://alalawiconsult.sa/contact/</loc><changefreq>weekly</changefreq></url>
 </urlset>
