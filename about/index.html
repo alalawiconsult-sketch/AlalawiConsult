@@ -789,6 +789,13 @@
     display:flex;align-items:center;justify-content:center;min-height:128px;
   }
   .accred-logo img{max-height:88px;width:auto;max-width:100%;object-fit:contain}
+
+  .sce-lockup{gap:12px}
+  .sce-lockup img{flex:0 0 auto}
+  .sce-name{color:#2F1960;font-weight:700;line-height:1.35;text-align:right;white-space:nowrap}
+  .trust-logo.sce-lockup .sce-name{font-size:.92rem}
+  .accred-logo.sce-lockup .sce-name{font-size:1.45rem}
+  @media (max-width:640px){.trust-logo.sce-lockup{gap:8px}.trust-logo.sce-lockup .sce-name{font-size:.82rem}.accred-logo.sce-lockup .sce-name{font-size:1.25rem}}
   .accred-card h3{font-size:1.5rem;margin-bottom:6px}
   .accred-card p{color:var(--muted);font-size:.97rem;flex:1}
   .accred-card a.official{
@@ -1477,8 +1484,8 @@
           </a>
         </div>
         <div class="accred-card reveal">
-          <div class="accred-logo">
-            <img src="/images/77cdad7e.png" width="415" height="174" loading="lazy" alt="شعار الهيئة السعودية للمهندسين" />
+          <div class="accred-logo sce-lockup">
+            <img src="/images/sce-logo-new.svg" width="954" height="954" loading="lazy" alt="شعار الهيئة السعودية للمهندسين الجديد" /><span class="sce-name">الهيئة السعودية<br />للمهندسين</span>
           </div>
           <h3>معتمدون لدى الهيئة السعودية للمهندسين</h3>
           <p>اعتماد مهني لممارسة الأعمال الهندسية وفق معايير الهيئة وضوابط مزاولة المهنة.</p>

@@ -803,6 +803,13 @@
     display:flex;align-items:center;justify-content:center;min-height:128px;
   }
   .accred-logo img{max-height:88px;width:auto;max-width:100%;object-fit:contain}
+
+  .sce-lockup{gap:12px}
+  .sce-lockup img{flex:0 0 auto}
+  .sce-name{color:#2F1960;font-weight:700;line-height:1.35;text-align:right;white-space:nowrap}
+  .trust-logo.sce-lockup .sce-name{font-size:.92rem}
+  .accred-logo.sce-lockup .sce-name{font-size:1.45rem}
+  @media (max-width:640px){.trust-logo.sce-lockup{gap:8px}.trust-logo.sce-lockup .sce-name{font-size:.82rem}.accred-logo.sce-lockup .sce-name{font-size:1.25rem}}
   .accred-card h3{font-size:1.5rem;margin-bottom:6px}
   .accred-card p{color:var(--muted);font-size:.97rem;flex:1}
   .accred-card a.official{
@@ -1426,7 +1433,7 @@
       <div class="hero-trust" aria-label="اعتمادات المكتب وبياناته الرسمية">
         <span class="trust-logos">
           <span class="trust-logo"><img src="/images/bffa8ca8.png" width="1239" height="378" alt="شعار أمانة منطقة الرياض" /></span>
-          <span class="trust-logo"><img src="/images/77cdad7e.png" width="415" height="174" alt="شعار الهيئة السعودية للمهندسين" /></span>
+          <span class="trust-logo sce-lockup"><img src="/images/sce-logo-new.svg" width="954" height="954" alt="شعار الهيئة السعودية للمهندسين الجديد" /><span class="sce-name">الهيئة السعودية<br />للمهندسين</span></span>
           <span class="trust-logo"><img src="/images/fd317970.png" width="1188" height="478" alt="شعار منصة بلدي" /></span>
         </span>
         <span class="trust-numbers">
